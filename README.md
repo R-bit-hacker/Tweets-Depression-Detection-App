@@ -25,3 +25,7 @@ A simple web app that detects signs of **depression in tweets** using a Machine 
 ```bash
 git clone https://github.com/your-username/tweets-depression-app.git
 cd tweets-depression-app
+
+## 🔗 Live App
+
+👉 [🧠 Try the App on Streamlit](https://tweets-depression-detection-app-qpe75fcyzgbmnbjkx2iygs.streamlit.app/)
